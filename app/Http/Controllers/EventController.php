@@ -76,6 +76,18 @@ class EventController extends Controller
         return redirect('/events')->with('success', 'Data Acara sukses diperbarui!');
     }
 
+    public function katalog()
+    {
+        $events = Event::with('category')->latest()->get();
+        return view('katalog', compact('events'));
+    }
+
+    public function show(Event $event)
+    {
+        $event->load('category');
+        return view('event_show', compact('event'));
+    }
+
     public function destroy(Event $event)
     {
         // [GARBAGE COLLECTION] Hancurkan fisik poster terlebih dahulu!
