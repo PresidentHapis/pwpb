@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::create('categories', function (Blueprint $table) {
             $table->id(); // ID Unik
+            $table->foreignId('user_id')->constrained()->onDelete('cascade');
 
             // Kolom Nama Kategori (Contoh: 'Class Meeting')
             $table->string('name');

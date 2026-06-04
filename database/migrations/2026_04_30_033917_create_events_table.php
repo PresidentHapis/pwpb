@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
 
             $table->foreignId('category_id')->constrained('categories');
+             $table->foreignId('user_id')->constrained()->onDelete('cascade');
 
 
             $table->string('title'); // Judul Acara

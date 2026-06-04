@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class Event extends Model
 {
 protected $fillable = [
-'category_id', 'title', 'event_date', 'location', 'quota', 'description', 'poster'
+'category_id','user_id', 'title', 'event_date', 'location', 'quota', 'description', 'poster'
 ];
 
 public function category()
