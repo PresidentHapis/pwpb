@@ -5,20 +5,20 @@
 
 <style>
     :root {
-        --lav-50:    #faf8ff;
-        --lav-100:   #ede8ff;
-        --lav-200:   #d4c8f5;
-        --lav-300:   #bbaee0;
-        --lav-600:   #7c5cbf;
-        --lav-700:   #6a4da8;
-        --lav-800:   #3d2a72;
-        --lav-text:  #6b549e;
-        --lav-muted: #7c6aac;
+        --lav-50:    #FFF1F2;
+        --lav-100:   #FFE4E6;
+        --lav-200:   #FECDD3;
+        --lav-300:   #FDA4AF;
+        --lav-600:   #9F1239;
+        --lav-700:   #881337;
+        --lav-800:   #4C0519;
+        --lav-text:  #881337;
+        --lav-muted: #9F1239;
     }
 
     .lav-page {
         min-height: 100vh;
-        background: linear-gradient(160deg, #f0ebff 0%, #faf8ff 50%, #f3eeff 100%);
+        background: linear-gradient(160deg, #FFF1F2 0%, #FFF1F2 50%, #FFE4E6 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -29,7 +29,7 @@
         background: #fff;
         border: 1px solid var(--lav-200);
         border-radius: 20px;
-        box-shadow: 0 4px 24px rgba(124, 92, 191, 0.1), 0 1px 4px rgba(124, 92, 191, 0.06);
+        box-shadow: 0 4px 24px rgba(159, 18, 57, 0.1), 0 1px 4px rgba(159, 18, 57, 0.06);
         padding: 3rem 2.5rem;
         text-align: center;
         max-width: 520px;
@@ -105,7 +105,7 @@
         display: inline-flex;
         align-items: center;
         gap: 7px;
-        box-shadow: 0 4px 12px rgba(124, 92, 191, 0.35);
+        box-shadow: 0 4px 12px rgba(159, 18, 57, 0.35);
         transition: background 0.15s, transform 0.1s;
     }
 

@@ -40,73 +40,60 @@
         to   { opacity: 1; transform: translateY(0); }
     }
 
-    .lv-badge {
-        position: absolute;
-        top: -13px; left: 50%; transform: translateX(-50%);
-        background: linear-gradient(135deg, #7c5cbf, #6a4da8);
-        color: #fff;
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: 0.8px;
-        padding: 4px 16px;
-        border-radius: 20px;
-        white-space: nowrap;
-        box-shadow: 0 3px 10px rgba(106,77,168,0.3);
-    }
 
-    .lv-heading { font-size: 22px; font-weight: 700; color: #3d2a72; text-align: center; margin: 0 0 4px; }
-    .lv-sub { font-size: 13px; color: #7c6aac; text-align: center; margin: 0 0 1.75rem; }
+    .lv-heading { font-size: 22px; font-weight: 700; color: #4C0519; text-align: center; margin: 0 0 4px; }
+    .lv-sub { font-size: 13px; color: #9F1239; text-align: center; margin: 0 0 1.75rem; }
 
     .lv-divider { display: flex; align-items: center; gap: 10px; margin: 0 0 1.5rem; }
-    .lv-divider-line { flex: 1; height: 1px; background: #d4c8f5; }
-    .lv-divider-text { font-size: 11px; color: #bbaee0; font-weight: 700; letter-spacing: 0.5px; white-space: nowrap; }
+    .lv-divider-line { flex: 1; height: 1px; background: #FECDD3; }
+    .lv-divider-text { font-size: 11px; color: #FDA4AF; font-weight: 700; letter-spacing: 0.5px; white-space: nowrap; }
 
     .lv-label {
         display: block;
         font-size: 12.5px; font-weight: 600;
-        color: #6a4da8; margin-bottom: 6px; letter-spacing: 0.3px;
+        color: #881337; margin-bottom: 6px; letter-spacing: 0.3px;
     }
     .lv-input-wrap { position: relative; margin-bottom: 1rem; }
     .lv-input-icon {
         position: absolute; left: 13px; top: 50%;
-        transform: translateY(-50%); color: #bbaee0;
+        transform: translateY(-50%); color: #FDA4AF;
         pointer-events: none;
     }
     .lv-input {
         width: 100%; box-sizing: border-box;
         padding: 11px 14px 11px 40px;
-        font-size: 14px; color: #3d2a72;
+        font-size: 14px; color: #4C0519;
         background: rgba(250,248,255,0.85);
-        border: 1.5px solid #d4c8f5;
+        border: 1.5px solid #FECDD3;
         border-radius: 12px; outline: none;
         transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
     }
-    .lv-input::placeholder { color: #bbaee0; }
+    .lv-input::placeholder { color: #FDA4AF; }
     .lv-input:focus {
-        border-color: #7c5cbf;
+        border-color: #9F1239;
         background: #fff;
-        box-shadow: 0 0 0 4px rgba(124,92,191,0.12);
+        box-shadow: 0 0 0 4px rgba(159,18,57,0.12);
     }
     .lv-toggle-pw {
         position: absolute; right: 13px; top: 50%;
         transform: translateY(-50%);
         background: none; border: none; cursor: pointer;
-        color: #bbaee0; padding: 0;
+        color: #FDA4AF; padding: 0;
         transition: color 0.15s;
     }
-    .lv-toggle-pw:hover { color: #7c5cbf; }
+    .lv-toggle-pw:hover { color: #9F1239; }
 
     .lv-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
     .lv-check-wrap { display: flex; align-items: center; gap: 7px; }
-    .lv-check { width: 15px; height: 15px; accent-color: #7c5cbf; cursor: pointer; }
-    .lv-check-label { font-size: 13px; color: #7c6aac; cursor: pointer; }
-    .lv-forgot { font-size: 13px; font-weight: 600; color: #7c5cbf; text-decoration: none; }
-    .lv-forgot:hover { color: #6a4da8; }
+    .lv-check { width: 15px; height: 15px; accent-color: #9F1239; cursor: pointer; }
+    .lv-check-label { font-size: 13px; color: #9F1239; cursor: pointer; }
+    .lv-forgot { font-size: 13px; font-weight: 600; color: #9F1239; text-decoration: none; }
+    .lv-forgot:hover { color: #881337; }
 
     .lv-btn {
         width: 100%; padding: 12px;
         font-size: 15px; font-weight: 700; color: #fff;
-        background: linear-gradient(135deg, #7c5cbf 0%, #6a4da8 100%);
+        background: linear-gradient(135deg, #9F1239 0%, #881337 100%);
         border: none; border-radius: 14px; cursor: pointer;
         box-shadow: 0 4px 18px rgba(106,77,168,0.32);
         transition: transform 0.12s, box-shadow 0.12s;
@@ -116,9 +103,9 @@
     .lv-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 22px rgba(106,77,168,0.4); }
     .lv-btn:active { transform: scale(0.98); }
 
-    .lv-register { text-align: center; font-size: 13px; color: #7c6aac; margin: 0; }
-    .lv-register a { color: #7c5cbf; font-weight: 700; text-decoration: none; }
-    .lv-register a:hover { color: #6a4da8; }
+    .lv-register { text-align: center; font-size: 13px; color: #9F1239; margin: 0; }
+    .lv-register a { color: #9F1239; font-weight: 700; text-decoration: none; }
+    .lv-register a:hover { color: #881337; }
 </style>
 
 <div class="lv-root">
@@ -126,7 +113,7 @@
     <div class="lv-orb lv-orb-2"></div>
 
     <div class="lv-card">
-        <div class="lv-badge">✦ Login</div>
+        
 
         <h1 class="lv-heading">Selamat Datang</h1>
         <p class="lv-sub">Masuk untuk mengelola acara sekolah Anda</p>

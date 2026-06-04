@@ -31,13 +31,13 @@
         background: #fff;
         border: 1px solid var(--lav-200);
         border-radius: 18px; overflow: hidden;
-        box-shadow: 0 2px 12px rgba(124,92,191,0.07);
+        box-shadow: 0 2px 12px rgba(159,18,57,0.07);
         transition: transform 0.2s, box-shadow 0.2s;
         display: flex; flex-direction: column;
     }
     .ev-card:hover {
         transform: translateY(-4px);
-        box-shadow: 0 8px 28px rgba(124,92,191,0.16);
+        box-shadow: 0 8px 28px rgba(159,18,57,0.16);
     }
 
     .ev-poster {
@@ -90,7 +90,7 @@
     .ev-btn-detail:hover {
         background: var(--lav-600); color: #fff;
         border-color: var(--lav-600);
-        box-shadow: 0 4px 14px rgba(124,92,191,0.3);
+        box-shadow: 0 4px 14px rgba(159,18,57,0.3);
     }
 
     .ev-empty {

@@ -25,43 +25,36 @@
         from { opacity: 0; transform: translateY(28px); }
         to   { opacity: 1; transform: translateY(0); }
     }
-    .lv-badge {
-        position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
-        background: linear-gradient(135deg, #7c5cbf, #6a4da8);
-        color: #fff; font-size: 11px; font-weight: 700;
-        letter-spacing: 0.8px; padding: 4px 16px;
-        border-radius: 20px; white-space: nowrap;
-        box-shadow: 0 3px 10px rgba(106,77,168,0.3);
-    }
-    .lv-heading { font-size: 21px; font-weight: 700; color: #3d2a72; text-align: center; margin: 0 0 4px; }
-    .lv-sub { font-size: 13px; color: #7c6aac; text-align: center; margin: 0 0 1.5rem; }
+   
+    .lv-heading { font-size: 21px; font-weight: 700; color: #4C0519; text-align: center; margin: 0 0 4px; }
+    .lv-sub { font-size: 13px; color: #9F1239; text-align: center; margin: 0 0 1.5rem; }
     .lv-divider { display: flex; align-items: center; gap: 10px; margin: 0 0 1.35rem; }
-    .lv-divider-line { flex: 1; height: 1px; background: #d4c8f5; }
-    .lv-divider-text { font-size: 11px; color: #bbaee0; font-weight: 700; letter-spacing: 0.5px; white-space: nowrap; }
+    .lv-divider-line { flex: 1; height: 1px; background: #FECDD3; }
+    .lv-divider-text { font-size: 11px; color: #FDA4AF; font-weight: 700; letter-spacing: 0.5px; white-space: nowrap; }
 
-    .lv-label { display: block; font-size: 12.5px; font-weight: 600; color: #6a4da8; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .lv-label { display: block; font-size: 12.5px; font-weight: 600; color: #881337; margin-bottom: 6px; letter-spacing: 0.3px; }
     .lv-label-mt { margin-top: 0.85rem; }
     .lv-input-wrap { position: relative; margin-bottom: 0.9rem; }
-    .lv-input-icon { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: #bbaee0; pointer-events: none; }
+    .lv-input-icon { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: #FDA4AF; pointer-events: none; }
     .lv-input {
         width: 100%; box-sizing: border-box;
         padding: 11px 14px 11px 40px; font-size: 14px;
-        color: #3d2a72; background: rgba(250,248,255,0.85);
-        border: 1.5px solid #d4c8f5; border-radius: 12px; outline: none;
+        color: #4C0519; background: rgba(250,248,255,0.85);
+        border: 1.5px solid #FECDD3; border-radius: 12px; outline: none;
         transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
         font-family: inherit;
     }
-    .lv-input::placeholder { color: #bbaee0; }
-    .lv-input:focus { border-color: #7c5cbf; background: #fff; box-shadow: 0 0 0 4px rgba(124,92,191,0.12); }
+    .lv-input::placeholder { color: #FDA4AF; }
+    .lv-input:focus { border-color: #9F1239; background: #fff; box-shadow: 0 0 0 4px rgba(159,18,57,0.12); }
     .lv-input.is-valid { border-color: #5dca9c; }
     .lv-input.is-error { border-color: #e2574a; }
 
     .lv-toggle-pw {
         position: absolute; right: 13px; top: 50%; transform: translateY(-50%);
         background: none; border: none; cursor: pointer;
-        color: #bbaee0; padding: 0; transition: color 0.15s;
+        color: #FDA4AF; padding: 0; transition: color 0.15s;
     }
-    .lv-toggle-pw:hover { color: #7c5cbf; }
+    .lv-toggle-pw:hover { color: #9F1239; }
 
     .lv-strength { margin-top: 6px; margin-bottom: 0.85rem; }
     .lv-strength-bars { display: flex; gap: 4px; margin-bottom: 4px; }
@@ -69,7 +62,7 @@
     .lv-strength-bar.weak   { background: #e2574a; }
     .lv-strength-bar.medium { background: #ef9f27; }
     .lv-strength-bar.strong { background: #5dca9c; }
-    .lv-strength-label { font-size: 11.5px; color: #bbaee0; }
+    .lv-strength-label { font-size: 11.5px; color: #FDA4AF; }
 
     .lv-match { font-size: 11.5px; margin-top: 5px; display: none; align-items: center; gap: 5px; }
     .lv-match.ok  { color: #27500a; display: flex; }
@@ -77,7 +70,7 @@
 
     .lv-btn {
         width: 100%; padding: 12px; font-size: 15px; font-weight: 700; color: #fff;
-        background: linear-gradient(135deg, #7c5cbf 0%, #6a4da8 100%);
+        background: linear-gradient(135deg, #9F1239 0%, #881337 100%);
         border: none; border-radius: 14px; cursor: pointer;
         box-shadow: 0 4px 18px rgba(106,77,168,0.32);
         transition: transform 0.12s, box-shadow 0.12s;
@@ -87,11 +80,11 @@
     .lv-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 22px rgba(106,77,168,0.4); }
     .lv-btn:active { transform: scale(0.98); }
 
-    .lv-login { text-align: center; font-size: 13px; color: #7c6aac; margin: 0; }
-    .lv-login a { color: #7c5cbf; font-weight: 700; text-decoration: none; }
-    .lv-login a:hover { color: #6a4da8; }
-    .lv-terms { font-size: 11.5px; color: #bbaee0; text-align: center; margin: 0.6rem 0 0; }
-    .lv-terms a { color: #7c5cbf; text-decoration: none; }
+    .lv-login { text-align: center; font-size: 13px; color: #9F1239; margin: 0; }
+    .lv-login a { color: #9F1239; font-weight: 700; text-decoration: none; }
+    .lv-login a:hover { color: #881337; }
+    .lv-terms { font-size: 11.5px; color: #FDA4AF; text-align: center; margin: 0.6rem 0 0; }
+    .lv-terms a { color: #9F1239; text-decoration: none; }
 </style>
 
 <div class="lv-root">
@@ -99,7 +92,7 @@
     <div class="lv-orb lv-orb-2"></div>
 
     <div class="lv-card">
-        <div class="lv-badge">✦ DAFTAR AKUN BARU</div>
+       
 
         <h1 class="lv-heading">Buat Akun</h1>
         <p class="lv-sub">Daftar sebagai panitia / admin acara sekolah</p>
@@ -193,7 +186,7 @@
         var label = document.getElementById('slabel');
         bars.forEach(function(b){ b.className = 'lv-strength-bar'; });
 
-        if (!val) { label.textContent = 'Masukkan kata sandi'; label.style.color = '#bbaee0'; return; }
+        if (!val) { label.textContent = 'Masukkan kata sandi'; label.style.color = '#FDA4AF'; return; }
 
         var score = 0;
         if (val.length >= 8) score++;
@@ -207,7 +200,7 @@
 
         for (var i = 0; i < score; i++) bars[i].classList.add(cls);
         label.textContent = texts[score] || '';
-        label.style.color = colors[cls] || '#bbaee0';
+        label.style.color = colors[cls] || '#FDA4AF';
         checkMatch();
     }
 

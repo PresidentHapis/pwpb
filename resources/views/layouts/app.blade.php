@@ -9,19 +9,19 @@
 
     <style>
         :root {
-            --lav-50:    #faf8ff;
-            --lav-100:   #ede8ff;
-            --lav-200:   #d4c8f5;
-            --lav-300:   #bbaee0;
-            --lav-600:   #7c5cbf;
-            --lav-700:   #6a4da8;
-            --lav-800:   #3d2a72;
-            --lav-text:  #6b549e;
-            --lav-muted: #7c6aac;
+            --lav-50:    #FFF1F2;
+            --lav-100:   #FFE4E6;
+            --lav-200:   #FECDD3;
+            --lav-300:   #FDA4AF;
+            --lav-600:   #9F1239;
+            --lav-700:   #881337;
+            --lav-800:   #4C0519;
+            --lav-text:  #881337;
+            --lav-muted: #9F1239;
         }
 
         body {
-            background: linear-gradient(160deg, #f0ebff 0%, #faf8ff 50%, #f3eeff 100%);
+            background: linear-gradient(160deg, #FFF1F2 0%, #FFF1F2 50%, #FFE4E6 100%);
             min-height: 100vh;
             font-family: sans-serif;
             display: flex;
@@ -31,7 +31,7 @@
         .lav-navbar {
             background: #fff;
             border-bottom: 1px solid var(--lav-200);
-            box-shadow: 0 2px 12px rgba(124, 92, 191, 0.08);
+            box-shadow: 0 2px 12px rgba(159, 18, 57, 0.08);
             padding: 0.75rem 0;
         }
         .lav-navbar .navbar-brand {
@@ -64,7 +64,7 @@
             border: 1px solid var(--lav-200); border-radius: 8px; padding: 5px 9px;
         }
         .lav-navbar .navbar-toggler-icon {
-            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%237c5cbf' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%239F1239' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
         }
 
         /* user badge */

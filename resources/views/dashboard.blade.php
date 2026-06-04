@@ -5,20 +5,20 @@
 
 <style>
     :root {
-        --lav-50:    #faf8ff;
-        --lav-100:   #ede8ff;
-        --lav-200:   #d4c8f5;
-        --lav-300:   #bbaee0;
-        --lav-600:   #7c5cbf;
-        --lav-700:   #6a4da8;
-        --lav-800:   #3d2a72;
-        --lav-text:  #6b549e;
-        --lav-muted: #7c6aac;
+        --lav-50:    #FFF1F2;
+        --lav-100:   #FFE4E6;
+        --lav-200:   #FECDD3;
+        --lav-300:   #FDA4AF;
+        --lav-600:   #9F1239;
+        --lav-700:   #881337;
+        --lav-800:   #4C0519;
+        --lav-text:  #881337;
+        --lav-muted: #9F1239;
     }
 
     .lav-page {
         min-height: 100vh;
-        background: linear-gradient(160deg, #f0ebff 0%, #faf8ff 50%, #f3eeff 100%);
+        background: linear-gradient(160deg, #FFF1F2 0%, #FFF1F2 50%, #FFE4E6 100%);
         padding: 2rem 1rem;
     }
 
@@ -65,12 +65,12 @@
         border: 1px solid var(--lav-200);
         border-radius: 20px;
         overflow: hidden;
-        box-shadow: 0 4px 24px rgba(124, 92, 191, 0.1), 0 1px 4px rgba(124, 92, 191, 0.06);
+        box-shadow: 0 4px 24px rgba(159, 18, 57, 0.1), 0 1px 4px rgba(159, 18, 57, 0.06);
     }
 
     /* ── Card Header ── */
     .lav-header {
-        background: linear-gradient(135deg, #ede8ff 0%, #f5f0ff 100%);
+        background: linear-gradient(135deg, #FFE4E6 0%, #FFF1F2 100%);
         border-bottom: 1px solid var(--lav-200);
         padding: 1.25rem 1.75rem;
         display: flex;
@@ -87,7 +87,7 @@
         align-items: center;
         justify-content: center;
         flex-shrink: 0;
-        box-shadow: 0 4px 12px rgba(124, 92, 191, 0.3);
+        box-shadow: 0 4px 12px rgba(159, 18, 57, 0.3);
     }
 
     .lav-icon-wrap i { font-size: 18px; color: #fff; }
@@ -163,14 +163,14 @@
         background: var(--lav-600);
         color: #fff;
         border-color: var(--lav-600);
-        box-shadow: 0 3px 8px rgba(124,92,191,0.3);
+        box-shadow: 0 3px 8px rgba(159,18,57,0.3);
     }
 
     .lav-btn-primary:hover {
         background: var(--lav-700);
         border-color: var(--lav-700);
         color: #fff;
-        box-shadow: 0 4px 12px rgba(124,92,191,0.4);
+        box-shadow: 0 4px 12px rgba(159,18,57,0.4);
     }
 
     .lav-btn-success {
@@ -219,11 +219,11 @@
 
     .lav-table tbody tr:last-child { border-bottom: none; }
 
-    .lav-table tbody tr:hover { background: #faf8ff; }
+    .lav-table tbody tr:hover { background: #FFF1F2; }
 
     .lav-table td {
         padding: 12px 16px;
-        color: #2d1f55;
+        color: #4C0519;
         vertical-align: middle;
     }
 

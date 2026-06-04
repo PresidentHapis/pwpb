@@ -5,20 +5,20 @@
 
 <style>
     :root {
-        --lav-50:    #faf8ff;
-        --lav-100:   #ede8ff;
-        --lav-200:   #d4c8f5;
-        --lav-300:   #bbaee0;
-        --lav-600:   #7c5cbf;
-        --lav-700:   #6a4da8;
-        --lav-800:   #3d2a72;
-        --lav-text:  #6b549e;
-        --lav-muted: #7c6aac;
+        --lav-50:    #FFF1F2;
+        --lav-100:   #FFE4E6;
+        --lav-200:   #FECDD3;
+        --lav-300:   #FDA4AF;
+        --lav-600:   #9F1239;
+        --lav-700:   #881337;
+        --lav-800:   #4C0519;
+        --lav-text:  #881337;
+        --lav-muted: #9F1239;
     }
 
     .lav-page {
         min-height: 100vh;
-        background: linear-gradient(160deg, #f0ebff 0%, #faf8ff 50%, #f3eeff 100%);
+        background: linear-gradient(160deg, #FFF1F2 0%, #FFF1F2 50%, #FFE4E6 100%);
         padding: 2.5rem 1rem;
     }
 
@@ -83,7 +83,7 @@
         display: inline-flex;
         align-items: center;
         gap: 7px;
-        box-shadow: 0 4px 12px rgba(124, 92, 191, 0.35);
+        box-shadow: 0 4px 12px rgba(159, 18, 57, 0.35);
         transition: background 0.15s, transform 0.1s;
         white-space: nowrap;
     }
@@ -133,7 +133,7 @@
         border: 1px solid var(--lav-200);
         border-radius: 20px;
         overflow: hidden;
-        box-shadow: 0 4px 24px rgba(124, 92, 191, 0.1), 0 1px 4px rgba(124, 92, 191, 0.06);
+        box-shadow: 0 4px 24px rgba(159, 18, 57, 0.1), 0 1px 4px rgba(159, 18, 57, 0.06);
     }
 
     /* ── Table ── */
@@ -146,7 +146,7 @@
     }
 
     .lav-table thead tr {
-        background: linear-gradient(135deg, #ede8ff 0%, #f5f0ff 100%);
+        background: linear-gradient(135deg, #FFE4E6 0%, #FFF1F2 100%);
         border-bottom: 1px solid var(--lav-200);
     }
 
@@ -173,7 +173,7 @@
 
     .lav-table td {
         padding: 14px 16px;
-        color: #2d1f55;
+        color: #4C0519;
         vertical-align: middle;
     }
 
@@ -267,7 +267,7 @@
         padding: 6px 12px;
         font-size: 12px;
         font-weight: 500;
-        color: #b54b7a;
+        color: #B45309;
         cursor: pointer;
         display: inline-flex;
         align-items: center;

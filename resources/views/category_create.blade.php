@@ -5,21 +5,21 @@
 <style>
     /* ── Lavender Theme Variables ── */
     :root {
-        --lav-50:   #faf8ff;
-        --lav-100:  #ede8ff;
-        --lav-200:  #d4c8f5;
-        --lav-300:  #bbaee0;
-        --lav-600:  #7c5cbf;
-        --lav-700:  #6a4da8;
-        --lav-800:  #3d2a72;
-        --lav-text: #6b549e;
-        --lav-muted: #7c6aac;
+        --lav-50:   #FFF1F2;
+        --lav-100:  #FFE4E6;
+        --lav-200:  #FECDD3;
+        --lav-300:  #FDA4AF;
+        --lav-600:  #9F1239;
+        --lav-700:  #881337;
+        --lav-800:  #4C0519;
+        --lav-text: #881337;
+        --lav-muted: #9F1239;
     }
 
     /* ── Page Background ── */
     .lav-page {
         min-height: 100vh;
-        background: linear-gradient(160deg, #f0ebff 0%, #faf8ff 50%, #f3eeff 100%);
+        background: linear-gradient(160deg, #FFF1F2 0%, #FFF1F2 50%, #FFE4E6 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -55,12 +55,12 @@
         border: 1px solid var(--lav-200);
         border-radius: 20px;
         overflow: hidden;
-        box-shadow: 0 4px 24px rgba(124, 92, 191, 0.1), 0 1px 4px rgba(124, 92, 191, 0.06);
+        box-shadow: 0 4px 24px rgba(159, 18, 57, 0.1), 0 1px 4px rgba(159, 18, 57, 0.06);
     }
 
     /* ── Card Header ── */
     .lav-header {
-        background: linear-gradient(135deg, #ede8ff 0%, #f5f0ff 100%);
+        background: linear-gradient(135deg, #FFE4E6 0%, #FFF1F2 100%);
         border-bottom: 1px solid var(--lav-200);
         padding: 1.5rem 1.75rem;
         display: flex;
@@ -77,7 +77,7 @@
         align-items: center;
         justify-content: center;
         flex-shrink: 0;
-        box-shadow: 0 4px 12px rgba(124, 92, 191, 0.3);
+        box-shadow: 0 4px 12px rgba(159, 18, 57, 0.3);
     }
 
     .lav-icon-wrap i {
@@ -135,7 +135,7 @@
         border-radius: 10px;
         padding: 10px 14px;
         font-size: 14px;
-        color: #2d1f55;
+        color: #4C0519;
         outline: none;
         transition: border-color 0.15s, box-shadow 0.15s;
         box-sizing: border-box;
@@ -147,7 +147,7 @@
 
     .lav-input:focus {
         border-color: var(--lav-600);
-        box-shadow: 0 0 0 3px rgba(124, 92, 191, 0.15);
+        box-shadow: 0 0 0 3px rgba(159, 18, 57, 0.15);
     }
 
     .lav-input.is-invalid {
@@ -177,7 +177,7 @@
 
     .lav-error {
         font-size: 12px;
-        color: #b54b7a;
+        color: #B45309;
         margin-top: 5px;
         display: flex;
         align-items: center;
@@ -188,7 +188,7 @@
     .lav-footer {
         padding: 1.25rem 1.75rem;
         border-top: 1px solid var(--lav-200);
-        background: linear-gradient(135deg, #f5f0ff 0%, #ede8ff 100%);
+        background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%);
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -243,13 +243,13 @@
         display: flex;
         align-items: center;
         gap: 7px;
-        box-shadow: 0 4px 12px rgba(124, 92, 191, 0.35);
+        box-shadow: 0 4px 12px rgba(159, 18, 57, 0.35);
         transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
     }
 
     .lav-btn-submit:hover {
         background: var(--lav-700);
-        box-shadow: 0 6px 16px rgba(124, 92, 191, 0.4);
+        box-shadow: 0 6px 16px rgba(159, 18, 57, 0.4);
     }
 
     .lav-btn-submit:active {

@@ -20,7 +20,7 @@
     .det-poster-wrap {
         width: 100%; border-radius: 20px; overflow: hidden;
         border: 1px solid var(--lav-200);
-        box-shadow: 0 8px 32px rgba(124,92,191,0.13);
+        box-shadow: 0 8px 32px rgba(159,18,57,0.13);
         margin-bottom: 1.75rem;
         background: var(--lav-100);
         aspect-ratio: 16/7;
@@ -40,11 +40,11 @@
         background: #fff;
         border: 1px solid var(--lav-200);
         border-radius: 20px; overflow: hidden;
-        box-shadow: 0 4px 24px rgba(124,92,191,0.08);
+        box-shadow: 0 4px 24px rgba(159,18,57,0.08);
     }
 
     .det-card-header {
-        background: linear-gradient(135deg, #ede8ff 0%, #f5f0ff 100%);
+        background: linear-gradient(135deg, #FFE4E6 0%, #FFF1F2 100%);
         border-bottom: 1px solid var(--lav-200);
         padding: 1.5rem 1.75rem;
     }
